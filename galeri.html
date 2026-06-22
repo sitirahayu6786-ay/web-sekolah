@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>SMA Swasta YBPI</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+<div class="container">
+<a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="gambar/logo.png">
+    <img src="gambar/logo2.png"
+         width="40"
+         height="40"
+         alt="Logo">
+
+    <span>SMA SWASTA YBPI</span>
+</a>
+
+<button class="navbar-toggler" type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link " href="index.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="profile.html">Profil Sekolah</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="guru.html">Tendik</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="fasilitas.html">Fasilitas</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="galeri.html">Galeri</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="informasi.html">Informasi Terbaru</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="kontak.html">Kontak</a>
+</li>
+
+</ul>
+</div>
+</div>
+</nav>
+
+
+<!-- BANNER GALERI -->
+<section class="galeri-header">
+    <div class="container text-center text-white">
+
+        <h1 class="display-4 fw-bold">
+            Galeri Sekolah
+        </h1>
+
+        <p class="lead">
+            Dokumentasi Kegiatan dan acara di SMA Swasta YBPI
+        </p>
+
+    </div>
+</section>
+
+<section class="container py-5 text-center">
+
+    <h2 class="fw-bold">
+        kumpulan moment di SMA Swasta YBPI
+    </h2>
+
+    <p class="text-muted">
+        Kumpulan dokumentasi kegiatan akademik, non-akademik,
+        prestasi siswa, serta ekstrakurikuler.
+    </p>
+
+</section>
+
+<section class="container pb-5">
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+    <div class="gallery-item">
+
+        <img src="gambar/guru23.jpeg"
+             class="img-fluid"
+             data-bs-toggle="modal"
+             data-bs-target="#imageModal"
+             onclick="showImage(this.src)">
+
+        <div class="gallery-caption">
+            <h5>perpisahan tahun ajar 2022-2023</h5>
+            <small>28 april 2023</small>
+        </div>
+
+    </div>
+</div>
+<div class="col-md-4">
+    <div class="gallery-item">
+
+        <img src="gambar/guru24.jpg"
+             class="img-fluid"
+             data-bs-toggle="modal"
+             data-bs-target="#imageModal"
+             onclick="showImage(this.src)">
+
+        <div class="gallery-caption">
+            <h5>perpisahan tahun ajar 2023-2024</h5>
+            <small>29 april 2024</small>
+        </div>
+
+    </div>
+</div>
+
+       <div class="col-md-4">
+    <div class="gallery-item">
+
+        <img src="gambar/guru25.jpeg"
+             class="img-fluid"
+             data-bs-toggle="modal"
+             data-bs-target="#imageModal"
+             onclick="showImage(this.src)">
+
+        <div class="gallery-caption">
+            <h5>perpisahan tahun ajar 2024-2025</h5>
+            <small>28 april 2025</small>
+        </div>
+
+    </div>
+</div>
+
+       
+       <div class="col-md-4">
+    <div class="gallery-item">
+
+        <img src="gambar/guru26.jpeg"
+             class="img-fluid"
+             data-bs-toggle="modal"
+             data-bs-target="#imageModal"
+             onclick="showImage(this.src)">
+
+        <div class="gallery-caption">
+            <h5>perpisahan tahun ajar 2025-2026 </h5>
+            <small>30 mei 2026</small>
+        </div>
+
+    </div>
+</div>
+
+       
+       <div class="col-md-4">
+    <div class="gallery-item">
+
+        <img src="gambar/kompas1.jpeg"
+             class="img-fluid"
+             data-bs-toggle="modal"
+             data-bs-target="#imageModal"
+             onclick="showImage(this.src)">
+
+        <div class="gallery-caption">
+            <h5>event kompas 2022</h5>
+            <small>februari 2022</small>
+        </div>
+
+    </div>
+</div>
+
+         <div class="col-md-4">
+    <div class="gallery-item">
+
+        <img src="gambar/spemuda.jpeg"
+             class="img-fluid"
+             data-bs-toggle="modal"
+             data-bs-target="#imageModal"
+             onclick="showImage(this.src)">
+
+        <div class="gallery-caption">
+            <h5>memperingati sumpah pemuda</h5>
+            <small>28 oktober 2024</small>
+        </div>
+
+    </div>
+</div>
+
+
+        </div>
+
+    </div>
+
+</section>
+<section class="container pb-5">
+
+    <div class="row g-4">
+
+         <div class="col-md-4">
+    <div class="gallery-item">
+
+        <img src="gambar/raimuna3.jpeg"
+             class="img-fluid"
+             data-bs-toggle="modal"
+             data-bs-target="#imageModal"
+             onclick="showImage(this.src)">
+
+        <div class="gallery-caption">
+            <h5>raimuna ranting</h5>
+            <small>21 FEBRUARI 2024</small>
+        </div>
+
+    </div>
+</div>
+
+          <div class="col-md-4">
+    <div class="gallery-item">
+
+        <img src="gambar/bukber.jpg"
+             class="img-fluid"
+             data-bs-toggle="modal"
+             data-bs-target="#imageModal"
+             onclick="showImage(this.src)">
+
+        <div class="gallery-caption">
+            <h5>acara buka bersama</h5>
+            <small>4 maret 2026</small>
+        </div>
+
+    </div>
+</div>
+
+          <div class="col-md-4">
+    <div class="gallery-item">
+
+        <img src="gambar/isra.jpg"
+             class="img-fluid"
+             data-bs-toggle="modal"
+             data-bs-target="#imageModal"
+             onclick="showImage(this.src)">
+
+        <div class="gallery-caption">
+            <h5>acara isra mi'raj</h5>
+            <small>16 FEBRUARI 2024</small>
+        </div>
+
+    </div>
+</div>
+
+        <div class="row g-4">
+
+         <div class="col-md-4">
+    <div class="gallery-item">
+
+        <img src="gambar/raimuna4.jpeg"
+             class="img-fluid"
+             data-bs-toggle="modal"
+             data-bs-target="#imageModal"
+             onclick="showImage(this.src)">
+
+        <div class="gallery-caption">
+            <h5>raimuna ranting</h5>
+            <small>21 FEBRUARI 2024</small>
+        </div>
+
+    </div>
+</div>
+
+        <div class="col-md-4">
+    <div class="gallery-item">
+
+        <img src="gambar/ujian.jpg"
+             class="img-fluid"
+             data-bs-toggle="modal"
+             data-bs-target="#imageModal"
+             onclick="showImage(this.src)">
+
+        <div class="gallery-caption">
+            <h5>ujian ANBK</h5>
+            <small>14 maret 2026</small>
+        </div>
+
+    </div>
+</div>
+ <div class="col-md-4">
+    <div class="gallery-item">
+
+        <img src="gambar/tentara3.jpeg"
+             class="img-fluid"
+             data-bs-toggle="modal"
+             data-bs-target="#imageModal"
+             onclick="showImage(this.src)">
+
+        <div class="gallery-caption">
+            <h5>paskibra 2024</h5>
+            <small>17 agustus2024</small>
+        </div>
+
+    </div>
+</div>
+
+            
+        </div>
+
+    </div>
+
+</section>
+
+
+<div class="modal fade"
+     id="imageModal"
+     tabindex="-1">
+
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-body p-0">
+
+                <img id="modalImage"
+                     src=""
+                     class="img-fluid w-100">
+
+            </div>
+
+        </div>
+
+    </div>
+
+<!-- FOOTER -->
+<footer class=" text-white text-center py-3">
+
+<p class="mb-0">
+© 2026 SMA Swasta YBPI | All Rights Reserved
+</p>
+
+</footer>
+<script>
+function showImage(src){
+    document.getElementById('modalImage').src = src;
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<!-- MODAL GALERI -->
+
+
+</div>
+</body>
+</html>
